@@ -80,4 +80,13 @@ func TestBFSGraphs(t *testing.T) {
 		assert.Equal(t, expected, traversal, "Failed on disconnected components")
 		assert.Equal(t, 2, levels)
 	})
+
+	t.Run("Triangle graph", func(t *testing.T) {
+		adjList := [][]int{{1, 2}, {0, 2}, {0, 1}}
+		expected := []int{0, 1, 2}
+
+		traversal, levels := bfsGraphs(adjList)
+		assert.Equal(t, expected, traversal)
+		assert.Equal(t, 2, levels)
+	})
 }
