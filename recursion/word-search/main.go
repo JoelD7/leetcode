@@ -1,4 +1,4 @@
-package word_search
+package main
 
 func exist(board [][]byte, word string) bool {
 	var backtrack func(index, i, j int) bool

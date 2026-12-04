@@ -1,8 +1,9 @@
-package longest_repeating_char_replacement
+package main
 
 import (
-	"github.com/stretchr/testify/require"
 	"testing"
+
+	"github.com/stretchr/testify/require"
 )
 
 func TestCharacterReplacement(t *testing.T) {

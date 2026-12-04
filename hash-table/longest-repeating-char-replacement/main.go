@@ -1,4 +1,4 @@
-package longest_repeating_char_replacement
+package main
 
 func characterReplacement(s string, k int) int {
 	freqMap := make([]int, 26)
