@@ -1,4 +1,4 @@
-package daily_temperatures
+package main
 
 func dailyTemperatures(temperatures []int) []int {
 	answer := make([]int, len(temperatures))
